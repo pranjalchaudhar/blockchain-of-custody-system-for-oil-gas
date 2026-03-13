@@ -1,0 +1,9 @@
+# Create the file and add dependencies
+
+flask
+streamlit
+web3
+py-solc-x
+pandas
+requests
+

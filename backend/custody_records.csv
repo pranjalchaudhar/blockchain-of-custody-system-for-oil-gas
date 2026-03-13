@@ -1,0 +1,9 @@
+SampleID,Location,CollectedBy,SampleType,Quantity,Quality,Date,Time,Notes,Hash
+S001,Beach A,John Doe,Oil Residue,10.0,Good,2025-10-30,18:34:16.272103,,2ee29bfe9d5e1839d88f54896b6a9cf3fe903373bd3ba84e33173c51bdf75c71
+S002,Beach B,Maya Fen,Debris,5.5,Contaminated,2025-10-14,18:35:00.257941,,eb4a4d6123363b97739f91e406976d498f6816b4af631b61fd0c8ebc97931d46
+S003,Beach C,Angela Din,Water Sample,10.5,Moderate,2025-10-30,18:41:16.794305,,4ea1327cbb72b8796b551b283da391951e89e9f2faa6bbd8a6de8753c43e0114
+S004,Beach B,Jake Hake,Sand Sample,10.0,Moderate,2025-10-23,19:25:42.721865,Sand is thick.,e89de36f0aac723960a1a207789ba58faab2b494a81b6f9f7ae646b490f7b7d1
+S005,Beach E,John Doe,Oil Residue,10.0,Moderate,2025-10-30,19:57:09.468617,,8c8151322c926976ee1e606c5964585c904574964bfd294c9826c93cc66de3ab
+S006,Beach A,Parth Shah,Oil Residue,10.0,Good,2025-11-07,09:07:07.858679,,da37847d6bac34f9511635deeaddd322de2b2283a6985a60eb23e3e8c5985de9
+S007,Beach B,Tia Sharma,Sand Sample,20.5,Good,2025-11-07,09:46:48.918245,,cccc6a588af98a4045dfef63f20c90f87abe73267b159ae3543cbf078b01c324
+S008,Beach D,Iva Jha,Water Sample,15.0,Good,2025-11-07,10:05:09.766830,,231d900f19cca55d75fa29eeb412cac25ec9c43fa81bd5dbe36db054d3cc9f85
